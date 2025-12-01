@@ -17,7 +17,7 @@ public void atest()
 		.when()
 		.post("http://49.249.28.218:8180/auth/realms/ninza/protocol/openid-connect/token");
 		res.then().log().all();
-		
+		System.out.println("Form Param");
 		//capture the token from response
 		String token=res.jsonPath().get("access_token");
 		
